@@ -1,11 +1,11 @@
 # Desarrollo de las consignas correspondientes a la evidencia 2 de **Etica y Deontología Profesional**
 
 ## Datos de la Empresa
-** - Empresa:** NextGen Data
-** - Socios:**
-** - CEO:**
-** - Empleados:**
-** - Cláusulas:**
+* **Empresa:** NextGen Data
+* **Socios:**
+* **CEO:**
+* **Empleados:**
+* **Cláusulas:**
 
 ### Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
 Desarrollo grupal
